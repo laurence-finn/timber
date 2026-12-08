@@ -1,3 +1,6 @@
+#
+# IMPORTANT: This is an old file and is no longer used in the current release.
+#
 # Name: Laurence Finn
 # Date: 2/27/2023
 # Description: Module for saving and loading Timber settings.

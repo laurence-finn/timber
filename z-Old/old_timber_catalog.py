@@ -1,3 +1,6 @@
+#
+# IMPORTANT: This is an old file and is no longer used in the current release.
+#
 # Name: Laurence Finn
 # Date: 2/25/2023
 # Description: Module for the Timber cataloging classes and functions.
