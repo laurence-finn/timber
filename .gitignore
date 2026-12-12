@@ -2,4 +2,4 @@
 /dist
 /.idea
 /timber.spec
-/venv
+/.venv
